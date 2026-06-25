@@ -1,0 +1,33 @@
+# Version control
+.git
+.gitignore
+
+# Editor / OS
+.vscode
+.idea
+*.DS_Store
+Thumbs.db
+
+# Local dev / Replit
+.replit
+.replit-artifact
+.local
+replit.nix
+attached_assets
+
+# Build artifacts (rebuilt in Docker)
+artifacts/api-server/dist
+artifacts/mockup-sandbox/dist
+lib/*/dist
+**/.tsbuildinfo
+
+# Node modules (installed fresh in Docker)
+**/node_modules
+
+# Logs
+*.log
+/tmp
+
+# Test files
+**/*.test.ts
+**/*.spec.ts
