@@ -10,6 +10,7 @@ import { registerWelcomeHandler, registerWelcomeCommands } from "./modules/welco
 import { registerModCommands } from "./modules/moderation/mod.commands";
 import { registerRaidCommands } from "./modules/raid/raid.commands";
 import { registerTokenCommands } from "./modules/token/token.register";
+import { registerTokenMetaCommands } from "./modules/token/token.meta";
 import { registerMentionCommands } from "./modules/mention/mention.command";
 import { registerFilterCommands, checkFilters } from "./modules/filters/filter.commands";
 import { registerAdminCommands } from "./modules/admin/admin.commands";
@@ -77,7 +78,8 @@ export function createBot() {
       `/optout — Stop receiving mentions\n` +
       `/optin — Resume receiving mentions\n\n` +
       `**🪙 Token**\n` +
-      `/token — Show registered token info`,
+      `/token — Show registered token info\n` +
+      `/price — Live price, volume & market cap`,
       { parse_mode: "Markdown" }
     );
   });
@@ -88,6 +90,7 @@ export function createBot() {
   registerModCommands(bot);
   registerRaidCommands(bot);
   registerTokenCommands(bot);
+  registerTokenMetaCommands(bot);
   registerMentionCommands(bot);
   registerFilterCommands(bot);
   registerAdminCommands(bot);

@@ -1,6 +1,7 @@
 import app from "./app";
 import { logger } from "./lib/logger";
 import { createBot } from "./bot";
+import { startScheduler } from "./services/scheduler";
 
 const rawPort = process.env["PORT"];
 
@@ -30,6 +31,7 @@ const bot = createBot();
 bot.start({
   onStart: (info) => {
     logger.info({ username: info.username }, "Telegram bot started");
+    startScheduler(bot);
   },
 }).catch((err) => {
   logger.error({ error: String(err) }, "Bot crashed");

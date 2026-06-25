@@ -33,7 +33,7 @@ export function registerXFeedCommands(bot: Bot) {
         set: { xFeedEnabled: true, xFeedAccounts: updated },
       });
 
-    await ctx.reply(`✅ Now watching @${handle} on X/Twitter\n\n⚠️ Note: Live feed requires a Twitter API key (set TWITTER_BEARER_TOKEN).`);
+    await ctx.reply(`✅ Now watching **@${handle}** on X/Twitter — new tweets will be posted here automatically.`, { parse_mode: "Markdown" });
   });
 
   bot.command("removexfeed", async (ctx) => {
