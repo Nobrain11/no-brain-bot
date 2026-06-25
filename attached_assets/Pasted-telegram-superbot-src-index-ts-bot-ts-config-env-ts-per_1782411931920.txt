@@ -1,0 +1,109 @@
+telegram-superbot/
+├─ src/
+│  ├─ index.ts
+│  ├─ bot.ts
+│
+│  ├─ config/
+│  │  ├─ env.ts
+│  │  ├─ permissions.ts
+│  │  ├─ limits.ts
+│  │  └─ features.ts
+│
+│  ├─ modules/
+│  │
+│  │  ├─ raid/
+│  │  │  ├─ raid.commands.ts
+│  │  │  ├─ raid.verify.ts
+│  │  │  ├─ raid.cooldown.ts
+│  │  │  └─ raid.rewards.ts
+│  │
+│  │  ├─ x-feed/
+│  │  │  ├─ feed.watcher.ts
+│  │  │  ├─ feed.parser.ts
+│  │  │  ├─ feed.format.ts
+│  │  │  ├─ feed.settings.ts
+│  │  │  └─ feed.commands.ts
+│  │
+│  │  ├─ buy-alert/
+│  │  │  ├─ buy.listener.ts
+│  │  │  ├─ buy.parser.ts
+│  │  │  ├─ buy.format.ts
+│  │  │  ├─ buy.buttons.ts
+│  │  │  ├─ buy.spotlight.ts
+│  │  │  └─ buy.settings.ts
+│  │
+│  │  ├─ volume/
+│  │  │  ├─ volume.cron.ts
+│  │  │  ├─ volume.cache.ts
+│  │  │  ├─ volume.calc.ts
+│  │  │  └─ volume.settings.ts
+│  │
+│  │  ├─ mention/
+│  │  │  ├─ mention.command.ts
+│  │  │  ├─ mention.rotate.ts
+│  │  │  ├─ mention.opt.ts
+│  │  │  └─ mention.limits.ts
+│  │
+│  │  ├─ moderation/
+│  │  │  ├─ spam.filter.ts
+│  │  │  ├─ link.guard.ts
+│  │  │  ├─ captcha.ts
+│  │  │  ├─ punish.ts
+│  │  │  └─ mod.commands.ts
+│  │
+│  │  ├─ rank/
+│  │  │  ├─ rank.command.ts
+│  │  │  ├─ xp.service.ts
+│  │  │  └─ leaderboard.ts
+│  │
+│  │  ├─ token/
+│  │  │  ├─ token.register.ts
+│  │  │  ├─ token.logo.ts
+│  │  │  ├─ token.meta.ts
+│  │  │  └─ token.validate.ts
+│  │
+│  │  ├─ welcome/
+│  │  │  ├─ welcome.handler.ts
+│  │  │  ├─ welcome.commands.ts
+│  │  │  ├─ welcome.format.ts
+│  │  │  └─ welcome.image.ts
+│  │
+│  │  ├─ filters/
+│  │  │  ├─ filter.middleware.ts
+│  │  │  ├─ filter.rules.ts
+│  │  │  ├─ filter.commands.ts
+│  │  │  ├─ filter.exempt.ts
+│  │  │  └─ filter.log.ts
+│  │
+│  │  ├─ listing/
+│  │  │  ├─ listing.register.ts
+│  │  │  ├─ listing.confirm.ts
+│  │  │  ├─ listing.post.ts
+│  │  │  └─ listing.format.ts
+│  │
+│  │  └─ admin/
+│  │     ├─ admin.commands.ts
+│  │     ├─ feature.toggle.ts
+│  │     └─ audit.log.ts
+│
+│  ├─ services/
+│  │  ├─ twitter.service.ts
+│  │  ├─ blockchain.service.ts
+│  │  ├─ scheduler.ts
+│  │  ├─ cache.service.ts
+│  │  └─ pricing.service.ts
+│
+│  ├─ db/
+│  │  ├─ schema.prisma
+│  │  ├─ client.ts
+│  │  └─ seeds.ts
+│
+│  ├─ utils/
+│  │  ├─ rateLimiter.ts
+│  │  ├─ logger.ts
+│  │  ├─ formatter.ts
+│  │  ├─ validator.ts
+│  │  └─ constants.ts
+│
+│  └─ types/
+│     └─ global.d.ts
