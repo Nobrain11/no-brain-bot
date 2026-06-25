@@ -1,5 +1,6 @@
 import app from "./app";
 import { logger } from "./lib/logger";
+import { createBot } from "./bot";
 
 const rawPort = process.env["PORT"];
 
@@ -23,3 +24,17 @@ app.listen(port, (err) => {
 
   logger.info({ port }, "Server listening");
 });
+
+const bot = createBot();
+
+bot.start({
+  onStart: (info) => {
+    logger.info({ username: info.username }, "Telegram bot started");
+  },
+}).catch((err) => {
+  logger.error({ error: String(err) }, "Bot crashed");
+  process.exit(1);
+});
+
+process.once("SIGINT", () => bot.stop());
+process.once("SIGTERM", () => bot.stop());
